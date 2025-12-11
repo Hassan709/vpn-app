@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">VPN App</string>
+    <string name="vpn_connected">Connected</string>
+    <string name="vpn_disconnected">Disconnected</string>
+    <string name="vpn_connecting">Connecting...</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="server_address">Server Address</string>
+    <string name="server_port">Server Port</string>
+    <string name="select_server">Select VPN Server</string>
+    <string name="vpn_permission_required">VPN permission is required to establish connection</string>
+    <string name="vpn_permission_denied">VPN permission denied</string>
+</resources>
