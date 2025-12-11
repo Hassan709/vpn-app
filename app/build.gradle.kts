@@ -59,7 +59,6 @@ dependencies {
     // Note: The app uses reflection to access OpenVPN classes,
     // so it will work even without this dependency at compile time.
     // You can add the library later if needed.
-    
     // Lifecycle components
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7")
