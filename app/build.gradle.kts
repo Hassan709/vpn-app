@@ -73,7 +73,6 @@ dependencies {
     
     // CardView
     implementation("androidx.cardview:cardview:1.0.0")
-    
     // Proxy Support Libraries
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
     implementation("com.squareup.okhttp3:okhttp-urlconnection:4.12.0")
